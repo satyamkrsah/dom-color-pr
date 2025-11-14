@@ -1,0 +1,24 @@
+let age = prompt("user kee age batao");
+if (age === null){
+    console.error("ypu cancelled it");
+}else {
+    if (age.trim() === "") {
+        console.error("please write something");
+    }
+    else{
+        age = Number(age); 
+        if (isNaN(age)) {
+            console.error("Please enter a number");
+        } else {
+            if (age > 0) console.error("aamanya h");
+            else if (age >=18) console.log("you can vote");
+            else console.log("you can't vote");
+        }
+       }
+}
+
+
+
+for(let i = 1; i < 11; i++){
+    console.log(`25 x ${i} = ${25 * i}`);
+}

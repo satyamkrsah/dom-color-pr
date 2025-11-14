@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, 
+body{
+    height: 100%;
+    width: 100%;
+    background-color: aqua;
+    color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.box{
+    height: 300px;
+    width: 250px;
+    background-color: blue;
+    border: 5px solid violet;
+    border-radius: 15px;
+}
+
+button{
+    background-color: bisque;
+    color: black;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+button:active{
+    scale: 0.8;
+    background-color: blueviolet;
+}
